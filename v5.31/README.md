@@ -21,7 +21,7 @@ A count of gene biotypes before and after can be found below:
 | Other	| 5,427 | 5,427 (+0)	|
 | **Total** | 61,342 | 61,361 (+19) |
 
-Note these totals are counted using the gene_biotype field, differing slightly from the [previous release](https://github.com/oldvalley49/chm13_annotation_v5.3/tree/master).
+Note these totals are counted using the gene_biotype field, differing slightly from the [previous release](https://github.com/salzberg-lab/T2T-CHM13/tree/main/v5.3).
 
 ## Methods
 
